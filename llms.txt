@@ -54,11 +54,22 @@
 - Systems Preprint #4 (v1.0.8 Addressable Washable Epistemic Memory): https://doi.org/10.5281/zenodo.25373011
 - Systems Preprint #3 (v1.0.7 Tri-Engine C11 Q14.18 / Mojo 1.2 / TPU Pallas): https://doi.org/10.5281/zenodo.25367892
 - OMRI Software Suite (v1.2.1, 52 Python modules + Rust CLI): Concept DOI https://doi.org/10.5281/zenodo.25320884 | Version DOI https://doi.org/10.5281/zenodo.25572410 (v1.2.0: 10.5281/zenodo.25550992, v1.1.9: 10.5281/zenodo.25509404, v1.0.6: 10.5281/zenodo.25330409)
-- Preprint #1 (OMRI Universal Layer MRI Levels 1-5): https://doi.org/10.5281/zenodo.25321036
-- Preprint #2 (OMRI-KV Live Cache Tomography Levels KV-0..KV-3): https://doi.org/10.5281/zenodo.25321394
-- OMRI Preprints #3-#14 (OMRI-TK..KVCACHE-CONFIRM-7B): archived under Concept DOI https://doi.org/10.5281/zenodo.25320884 (v1.1.9: https://doi.org/10.5281/zenodo.25509404)
-- OMRI Preprint #15 (OMRI-EVICT-RETENTION-LOG, v1.2.0, 17 lineages): archived in https://doi.org/10.5281/zenodo.25550992
-- OMRI Preprint #16 (OMRI-KVCACHE-PACKED-INT4, v1.2.1, 17 models / G=13, 65/65 exact untyped_storage byte matches, matched-byte H2O vs KIVI, clean Holm(3) + Bonferroni(3)): archived in https://doi.org/10.5281/zenodo.25572410
+- OMRI Preprint #1 (Layer MRI, v1.0.5): https://doi.org/10.5281/zenodo.25321036 (sw archive: https://doi.org/10.5281/zenodo.25320885)
+- OMRI Preprint #2 (OMRI-KV, v1.0.5): https://doi.org/10.5281/zenodo.25321394 (sw archive: https://doi.org/10.5281/zenodo.25320885)
+- OMRI Preprint #3 (OMRI-TK, v1.1.0): https://doi.org/10.5281/zenodo.25575934 (sw archive: https://doi.org/10.5281/zenodo.25372912)
+- OMRI Preprint #4 (OMRI-FA, v1.1.0): https://doi.org/10.5281/zenodo.25576121 (sw archive: https://doi.org/10.5281/zenodo.25372912)
+- OMRI Preprint #5 (OMRI-RK, v1.1.0): https://doi.org/10.5281/zenodo.25576230 (sw archive: https://doi.org/10.5281/zenodo.25372912)
+- OMRI Preprint #6 (OMRI-COT, v1.1.1): https://doi.org/10.5281/zenodo.25576324 (sw archive: https://doi.org/10.5281/zenodo.25387173)
+- OMRI Preprint #7 (OMRI-AGENT, v1.1.1): https://doi.org/10.5281/zenodo.25576418 (sw archive: https://doi.org/10.5281/zenodo.25387173)
+- OMRI Preprint #8 (OMRI-QUANT / CI, v1.1.1): https://doi.org/10.5281/zenodo.25576484 (sw archive: https://doi.org/10.5281/zenodo.25387173)
+- OMRI Preprint #9 (OMRI-QUANT v2, v1.1.4): https://doi.org/10.5281/zenodo.25576668 (sw archive: https://doi.org/10.5281/zenodo.25433861)
+- OMRI Preprint #10 (OMRI-MULTITURN, v1.1.5): https://doi.org/10.5281/zenodo.25576734 (sw archive: https://doi.org/10.5281/zenodo.25438902)
+- OMRI Preprint #11 (OMRI-ABSTENTION, v1.1.6): https://doi.org/10.5281/zenodo.25576755 (sw archive: https://doi.org/10.5281/zenodo.25473508)
+- OMRI Preprint #12 (OMRI-KVCACHE-FRACTURE, v1.1.7): https://doi.org/10.5281/zenodo.25576978 (sw archive: https://doi.org/10.5281/zenodo.25478027)
+- OMRI Preprint #13 (OMRI-KVCACHE-COMPETENT-2K, v1.1.8): https://doi.org/10.5281/zenodo.25577109 (sw archive: https://doi.org/10.5281/zenodo.25487056)
+- OMRI Preprint #14 (OMRI-KVCACHE-CONFIRM-7B, v1.1.9): https://doi.org/10.5281/zenodo.25577345 (sw archive: https://doi.org/10.5281/zenodo.25509404)
+- OMRI Preprint #15 (OMRI-EVICT-RETENTION-LOG, v1.2.0): https://doi.org/10.5281/zenodo.25577490 (sw archive: https://doi.org/10.5281/zenodo.25550992)
+- OMRI Preprint #16 (OMRI-KVCACHE-PACKED-INT4, v1.2.1): https://doi.org/10.5281/zenodo.25575563 (sw archive: https://doi.org/10.5281/zenodo.25572410)
 
 ## 3. Sibling OMRI (Open LLM MRI) Official Channels (Isolated Release Cycle)
 
