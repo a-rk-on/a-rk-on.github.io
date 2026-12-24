@@ -2556,26 +2556,26 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
   <div id="product-omri"><span id="section-omri"></span>
     <section class="hero">
       <div class="eyebrow">
-        <span data-lang="ru">OMRI (Open LLM MRI) v1.2.4 · Открытый МРТ-сканер нейросетей и CI-шлюз · 16 препринтов в CERN Zenodo (самодепонирование + аудит Консилиума) · Apache-2.0</span>
-        <span data-lang="en">OMRI (Open LLM MRI) v1.2.4 · Open-Source LLM MRI Scanner &amp; CI Gate · 16 Self-Deposited CERN Zenodo Preprints · Apache-2.0</span>
+        <span data-lang="ru">OMRI (Open LLM MRI) v1.2.4 · Открытый МРТ-сканер нейросетей и CI-шлюз · 18 препринтов в CERN Zenodo (самодепонирование + аудит Консилиума) · Apache-2.0</span>
+        <span data-lang="en">OMRI (Open LLM MRI) v1.2.4 · Open-Source LLM MRI Scanner &amp; CI Gate · 18 Self-Deposited CERN Zenodo Preprints · Apache-2.0</span>
       </div>
 
       <div data-lang="ru">
-        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — открытый 8-приборный МРТ-сканер весов, <code>KV</code>-кэша, <code>RAG/KAG</code>, <code>CoT</code>, агентов и квантизации</h1>
+        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — открытый 21-модульный МРТ-сканер весов, <code>KV</code>-кэша, <code>RAG/KAG</code>, <code>CoT</code>, агентов и квантизации</h1>
         <p class="hero-lead">
           Отдельный научно-измерительный прибор (<code>pip install "omri[scan]==1.2.4"</code> · <code>cargo install omri --version "=1.2.4"</code> · <code>54</code> модуля Python + Rust CLI, <code>0</code> внешних БД, <code>0</code> вызовов <code>LLM-as-a-Judge</code>), проверяющий открытые модели любых производителей (<code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba / Mamba-2</code> и <code>RWKV-7</code>) по точным каузальным законам сохранения и 40-символьным SHA-хэшам ревизий.
         </p>
       </div>
       <div data-lang="en">
-        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — Vendor-Neutral 8-Instrument Mechanistic MRI Suite &amp; Deterministic CI Gate</h1>
+        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — Vendor-Neutral 21-Module Mechanistic MRI Suite &amp; Deterministic CI Gate</h1>
         <p class="hero-lead">
           Standalone open-source diagnostic instrument (<code>pip install "omri[scan]==1.2.4"</code> · <code>cargo install omri --version "=1.2.4"</code> · <code>54</code> Python modules + Rust CLI, <code>0</code> external DBs, <code>0</code> <code>LLM-as-a-Judge</code> calls) auditing <code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba / Mamba-2</code>, and <code>RWKV-7</code> checkpoints via exact <code>FP64</code> conservation laws and pinned 40-character commit SHAs.
         </p>
       </div>
 
       <div class="box box-strong" style="margin:14px 0 16px">
-        <div data-lang="ru"><strong>Запуск всех 8 приборов <code>OMRI v1.2.4</code> (<code>27/27</code> tests) одной командой (+ автономный <code>HTML5/SVG</code> атлас и CI-шлюз):</strong></div>
-        <div data-lang="en"><strong>Run All 8 Instruments of <code>OMRI v1.2.4</code> in One Command (+ Offline <code>HTML5/SVG</code> Atlas &amp; CI Gate):</strong></div>
+        <div data-lang="ru"><strong>Запуск всех 21 модулей <code>OMRI v1.2.4</code> (<code>27/27</code> tests) одной командой (+ автономный <code>HTML5/SVG</code> атлас и CI-шлюз):</strong></div>
+        <div data-lang="en"><strong>Run All 21 Modules of <code>OMRI v1.2.4</code> in One Command (+ Offline <code>HTML5/SVG</code> Atlas &amp; CI Gate):</strong></div>
         <div class="cmd-box">
           <code id="omri-cmd">pip install "omri[scan]==1.2.4" &amp;&amp; omri --model Qwen/Qwen2.5-1.5B --rate-distortion --verify-slim-recipe --task-kernel --rag-kag-mri --cot-mri --agent-mri --quant-mri --multiturn-mri --kv-competent-mri --kv-confirm-mri --evict-retention-mri --out mri.json --out-html atlas.html</code>
           <button class="copy-btn" onclick="copyTextById('omri-cmd', this)">
@@ -2600,7 +2600,7 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
     <!-- OMRI HUMAN vs SCIENTIST VIEW SWITCHER -->
     <div class="mode-bar" role="tablist" aria-label="OMRI Audience View">
       <button class="mode-btn active" id="tab-omri-human" onclick="setOmriView('human')">
-        <span class="m-title"><span data-lang="ru">1. Для людей — 8 приборов МРТ простыми словами</span><span data-lang="en">1. Human View — 8 MRI Instruments in Plain Words</span></span>
+        <span class="m-title"><span data-lang="ru">1. Для людей — 21 модуль МРТ простыми словами</span><span data-lang="en">1. Human View — 21 MRI Modules in Plain Words</span></span>
         <span class="m-sub"><span data-lang="ru">Без формул: 18 самостоятельных препринтов (№1–№18) на CERN Zenodo</span><span data-lang="en">Zero jargon: 18 standalone preprints (#1–#18) on CERN Zenodo</span></span>
       </button>
       <button class="mode-btn" id="tab-omri-sci" onclick="setOmriView('sci')">
