@@ -53,7 +53,7 @@
 - Systems Preprint #5 (v1.0.9 Sub-2 GiB Streaming Adaptation & Zero-RAM Quantization): https://doi.org/10.5281/zenodo.25380821
 - Systems Preprint #4 (v1.0.8 Addressable Washable Epistemic Memory): https://doi.org/10.5281/zenodo.25373011
 - Systems Preprint #3 (v1.0.7 Tri-Engine C11 Q14.18 / Mojo 1.2 / TPU Pallas): https://doi.org/10.5281/zenodo.25367892
-- OMRI Software Suite (v1.2.3, 54 Python modules + Rust CLI): Concept DOI https://doi.org/10.5281/zenodo.25320884 | Version DOI https://doi.org/10.5281/zenodo.25592679 (v1.2.0: 10.5281/zenodo.25550992, v1.1.9: 10.5281/zenodo.25509404, v1.0.6: 10.5281/zenodo.25330409)
+- OMRI Software Suite (v1.2.4, 54 Python modules + Rust CLI): Concept DOI https://doi.org/10.5281/zenodo.25320884 | Version DOI https://doi.org/10.5281/zenodo.25613752 (v1.2.0: 10.5281/zenodo.25550992, v1.1.9: 10.5281/zenodo.25509404, v1.0.6: 10.5281/zenodo.25330409)
 - OMRI Preprint #1 (Layer MRI, v1.0.5): https://doi.org/10.5281/zenodo.25321036 (sw archive: https://doi.org/10.5281/zenodo.25320885)
 - OMRI Preprint #2 (OMRI-KV, v1.0.5): https://doi.org/10.5281/zenodo.25321394 (sw archive: https://doi.org/10.5281/zenodo.25320885)
 - OMRI Preprint #3 (OMRI-TK, v1.1.0): https://doi.org/10.5281/zenodo.25575934 (sw archive: https://doi.org/10.5281/zenodo.25372912)
@@ -71,7 +71,7 @@
 - OMRI Preprint #15 (OMRI-EVICT-RETENTION-LOG, v1.2.0): https://doi.org/10.5281/zenodo.25577490 (sw archive: https://doi.org/10.5281/zenodo.25550992)
 - OMRI Preprint #16 (OMRI-KVCACHE-PACKED-INT4, v1.2.1): https://doi.org/10.5281/zenodo.25575563 (sw archive: https://doi.org/10.5281/zenodo.25572410)
 - OMRI Preprint #17 (OMRI-ISOLATED-RECENT-SWEEP, v1.2.2): https://doi.org/10.5281/zenodo.25584636 (sw archive: https://doi.org/10.5281/zenodo.25584617)
-- OMRI Preprint #18 (OMRI-MULTILINGUAL, v1.2.3): https://doi.org/10.5281/zenodo.25592762 (sw archive: https://doi.org/10.5281/zenodo.25592679)
+- OMRI Preprint #18 (OMRI-MULTILINGUAL, v1.2.4): https://doi.org/10.5281/zenodo.25613791 (concept: https://doi.org/10.5281/zenodo.25592761, sw archive: https://doi.org/10.5281/zenodo.25613752)
 
 ## 3. Sibling OMRI (Open LLM MRI) Official Channels (Isolated Release Cycle)
 
