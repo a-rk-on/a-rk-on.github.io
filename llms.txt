@@ -76,6 +76,7 @@
 - OMRI Preprint #20 (OMRI-EVICT-POLICY-X-SCRIPT, v1.2.6): https://doi.org/10.5281/zenodo.25626007 (concept: https://doi.org/10.5281/zenodo.25626006, sw archive: https://doi.org/10.5281/zenodo.25625989)
 - OMRI Preprint #21 (OMRI-PERHEAD-AND-SPAN-KV, v1.2.7): https://doi.org/10.5281/zenodo.25635691 (concept: https://doi.org/10.5281/zenodo.25635690, sw archive: https://doi.org/10.5281/zenodo.25635676)
 - OMRI Preprint #22 (OMRI-HEAD-SYNC-VS-ADAKV, v1.2.8): https://doi.org/10.5281/zenodo.25650166 (concept: https://doi.org/10.5281/zenodo.25650165, sw archive: https://doi.org/10.5281/zenodo.25650157)
+- OMRI Preprint #22 (OMRI-HEAD-SYNC-VS-ADAKV, v1.2.8): https://doi.org/10.5281/zenodo.25650166 (concept: https://doi.org/10.5281/zenodo.25650165, sw archive: https://doi.org/10.5281/zenodo.25650157)
 
 ## 3. Sibling OMRI (Open LLM MRI) Official Channels (Isolated Release Cycle)
 
