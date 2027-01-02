@@ -59,7 +59,7 @@
 - Systems Preprint #5 (v1.0.9 Sub-2 GiB Streaming Adaptation & Zero-RAM Quantization): https://doi.org/10.5281/zenodo.25380821
 - Systems Preprint #4 (v1.0.8 Addressable Washable Epistemic Memory): https://doi.org/10.5281/zenodo.25373011
 - Systems Preprint #3 (v1.0.7 Tri-Engine C11 Q14.18 / Mojo 1.2 / TPU Pallas): https://doi.org/10.5281/zenodo.25367892
-- OMRI Software Suite (v1.3.7, 68 Python modules + Rust CLI): Concept DOI https://doi.org/10.5281/zenodo.25320884 | Version DOI https://doi.org/10.5281/zenodo.25873616 (v1.2.0: 10.5281/zenodo.25550992, v1.1.9: 10.5281/zenodo.25509404, v1.0.6: 10.5281/zenodo.25330409)
+- OMRI Software Suite (v1.3.8, 69 Python modules + Rust CLI): Concept DOI https://doi.org/10.5281/zenodo.25320884 | Version DOI https://doi.org/10.5281/zenodo.25901299 (v1.2.0: 10.5281/zenodo.25550992, v1.1.9: 10.5281/zenodo.25509404, v1.0.6: 10.5281/zenodo.25330409)
 - OMRI Preprint #1 (Layer MRI, v1.0.5): https://doi.org/10.5281/zenodo.25321036 (sw archive: https://doi.org/10.5281/zenodo.25320885)
 - OMRI Preprint #2 (OMRI-KV, v1.0.5): https://doi.org/10.5281/zenodo.25321394 (sw archive: https://doi.org/10.5281/zenodo.25320885)
 - OMRI Preprint #3 (OMRI-TK, v1.1.0): https://doi.org/10.5281/zenodo.25575934 (sw archive: https://doi.org/10.5281/zenodo.25372912)
@@ -96,6 +96,7 @@
 - OMRI Preprint #34 (OMRI-INT4-GQA-FUSED-8K, v1.3.4): https://doi.org/10.5281/zenodo.25835124 (concept: https://doi.org/10.5281/zenodo.25835123, prereg: https://doi.org/10.5281/zenodo.25832031, sw archive: https://doi.org/10.5281/zenodo.25835076)
 - OMRI Preprint #35 (OMRI-INT4-GQA-WARPSWEEP-AND-ORDERCTRL, v1.3.5): https://doi.org/10.5281/zenodo.25854243 (concept: https://doi.org/10.5281/zenodo.25854242, prereg: https://doi.org/10.5281/zenodo.25840055, sw archive: https://doi.org/10.5281/zenodo.25854200)
 - OMRI Preprint #36 (OMRI-INT4-TILEN-SPLITK-FACTORIAL-AND-G2REV, v1.3.6): https://doi.org/10.5281/zenodo.25872373 (concept: https://doi.org/10.5281/zenodo.25872372, prereg: https://doi.org/10.5281/zenodo.25860870, sw archive: https://doi.org/10.5281/zenodo.25872323)
+- OMRI Preprint #37 (OMRI-INT4-LGC-CLOCKLOCK-CAUSAL-CROSSOVER, v1.3.8): https://doi.org/10.5281/zenodo.25901337 (concept: https://doi.org/10.5281/zenodo.25901336, prereg v2: https://doi.org/10.5281/zenodo.25894352, v1: https://doi.org/10.5281/zenodo.25893952, sw archive: https://doi.org/10.5281/zenodo.25901299)
 
 ## 3. Sibling OMRI (Open LLM MRI) Official Channels (Isolated Release Cycle)
 

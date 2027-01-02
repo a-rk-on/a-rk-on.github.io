@@ -2696,39 +2696,39 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
   <div id="product-omri"><span id="section-omri"></span>
     <section class="hero">
       <div class="eyebrow">
-        <span data-lang="ru">OMRI (Open LLM MRI) v1.3.7 · Открытый МРТ-сканер нейросетей и CI-шлюз · 36 препринтов в CERN Zenodo (самодепонирование + аудит Консилиума) · Apache-2.0</span>
-        <span data-lang="en">OMRI (Open LLM MRI) v1.3.7 · Open-Source LLM MRI Scanner &amp; CI Gate · 36 Self-Deposited CERN Zenodo Preprints · Apache-2.0</span>
+        <span data-lang="ru">OMRI (Open LLM MRI) v1.3.8 · Открытый МРТ-сканер нейросетей и CI-шлюз · 37 препринтов в CERN Zenodo (самодепонирование + аудит Консилиума) · Apache-2.0</span>
+        <span data-lang="en">OMRI (Open LLM MRI) v1.3.8 · Open-Source LLM MRI Scanner &amp; CI Gate · 37 Self-Deposited CERN Zenodo Preprints · Apache-2.0</span>
       </div>
 
       <div data-lang="ru">
-        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — открытый 33-модульный МРТ-сканер весов, <code>KV</code>-кэша, <code>RAG/KAG</code>, <code>CoT</code>, агентов и квантизации</h1>
+        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — открытый 34-модульный МРТ-сканер весов, <code>KV</code>-кэша, <code>RAG/KAG</code>, <code>CoT</code>, агентов и квантизации</h1>
         <p class="hero-lead">
-          Отдельный научно-измерительный прибор (<code>pip install "omri[scan]==1.3.7"</code> · <code>cargo install omri --version "=1.3.7"</code> · <code>68</code> модуля Python + Rust CLI, <code>0</code> внешних БД, <code>0</code> вызовов <code>LLM-as-a-Judge</code>), проверяющий открытые модели любых производителей (<code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba / Mamba-2</code> и <code>RWKV-7</code>) по точным каузальным законам сохранения и 40-символьным SHA-хэшам ревизий.
+          Отдельный научно-измерительный прибор (<code>pip install "omri[scan]==1.3.8"</code> · <code>cargo install omri --version "=1.3.8"</code> · <code>69</code> модуля Python + Rust CLI, <code>0</code> внешних БД, <code>0</code> вызовов <code>LLM-as-a-Judge</code>), проверяющий открытые модели любых производителей (<code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba / Mamba-2</code> и <code>RWKV-7</code>) по точным каузальным законам сохранения и 40-символьным SHA-хэшам ревизий.
         </p>
       </div>
       <div data-lang="en">
-        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — Vendor-Neutral 33-Module Mechanistic MRI Suite &amp; Deterministic CI Gate</h1>
+        <h1><code>OMRI</code> (<code>Open LLM MRI</code>) — Vendor-Neutral 34-Module Mechanistic MRI Suite &amp; Deterministic CI Gate</h1>
         <p class="hero-lead">
-          Standalone open-source diagnostic instrument (<code>pip install "omri[scan]==1.3.7"</code> · <code>cargo install omri --version "=1.3.7"</code> · <code>54</code> Python modules + Rust CLI, <code>0</code> external DBs, <code>0</code> <code>LLM-as-a-Judge</code> calls) auditing <code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba / Mamba-2</code>, and <code>RWKV-7</code> checkpoints via exact <code>FP64</code> conservation laws and pinned 40-character commit SHAs.
+          Standalone open-source diagnostic instrument (<code>pip install "omri[scan]==1.3.8"</code> · <code>cargo install omri --version "=1.3.8"</code> · <code>54</code> Python modules + Rust CLI, <code>0</code> external DBs, <code>0</code> <code>LLM-as-a-Judge</code> calls) auditing <code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba / Mamba-2</code>, and <code>RWKV-7</code> checkpoints via exact <code>FP64</code> conservation laws and pinned 40-character commit SHAs.
         </p>
       </div>
 
       <div class="box box-strong" style="margin:14px 0 16px">
-        <div data-lang="ru"><strong>Запуск всех 33 модуля <code>OMRI v1.3.7</code> (<code>39/39</code> tests) одной командой (+ автономный <code>HTML5/SVG</code> атлас и CI-шлюз):</strong></div>
-        <div data-lang="en"><strong>Run All 33 Modules of <code>OMRI v1.3.7</code> in One Command (+ Offline <code>HTML5/SVG</code> Atlas &amp; CI Gate):</strong></div>
+        <div data-lang="ru"><strong>Запуск всех 34 модуля <code>OMRI v1.3.8</code> (<code>40/40</code> tests) одной командой (+ автономный <code>HTML5/SVG</code> атлас и CI-шлюз):</strong></div>
+        <div data-lang="en"><strong>Run All 34 Modules of <code>OMRI v1.3.8</code> in One Command (+ Offline <code>HTML5/SVG</code> Atlas &amp; CI Gate):</strong></div>
         <div class="cmd-box">
-          <code id="omri-cmd">pip install "omri[scan]==1.3.7" &amp;&amp; omri --model Qwen/Qwen2.5-1.5B --rate-distortion --verify-slim-recipe --task-kernel --rag-kag-mri --cot-mri --agent-mri --quant-mri --multiturn-mri --kv-competent-mri --kv-confirm-mri --evict-retention-mri --out mri.json --out-html atlas.html</code>
+          <code id="omri-cmd">pip install "omri[scan]==1.3.8" &amp;&amp; omri --model Qwen/Qwen2.5-1.5B --rate-distortion --verify-slim-recipe --task-kernel --rag-kag-mri --cot-mri --agent-mri --quant-mri --multiturn-mri --kv-competent-mri --kv-confirm-mri --evict-retention-mri --out mri.json --out-html atlas.html</code>
           <button class="copy-btn" onclick="copyTextById('omri-cmd', this)">
             <span data-lang="ru">Скопировать</span>
             <span data-lang="en">Copy</span>
           </button>
         </div>
         <div class="links-row" style="margin-top:10px">
-          <a class="btn-link primary" href="https://doi.org/10.5281/zenodo.25873616">CERN Zenodo v1.3.7 (10.5281/zenodo.25873616)</a>
-          <a class="btn-link primary" href="https://colab.research.google.com/github/a-rk-on/omri/blob/main/notebooks/OMRI_v1_3_7_1Click_Suite_Replication.ipynb">1-Click Colab v1.3.7 (KVCACHE-PACKED-INT4)</a>
+          <a class="btn-link primary" href="https://doi.org/10.5281/zenodo.25901299">CERN Zenodo v1.3.8 (10.5281/zenodo.25901299)</a>
+          <a class="btn-link primary" href="https://colab.research.google.com/github/a-rk-on/omri/blob/main/notebooks/OMRI_v1_3_8_1Click_Suite_Replication.ipynb">1-Click Colab v1.3.8 (KVCACHE-PACKED-INT4)</a>
           <a class="btn-link" href="https://github.com/a-rk-on/omri">GitHub (a-rk-on/omri)</a>
           <a class="btn-link" href="https://github.com/a-rk-on/omri/blob/main/CHANGELOG.md">CHANGELOG</a>
-          <a class="btn-link" href="https://pypi.org/project/omri/1.3.7/">PyPI (omri==1.3.7)</a>
+          <a class="btn-link" href="https://pypi.org/project/omri/1.3.8/">PyPI (omri==1.3.8)</a>
           <a class="btn-link" href="https://crates.io/crates/omri">crates.io (omri)</a>
           <a class="btn-link" href="https://huggingface.co/a-rk-on/omri">Hugging Face (a-rk-on/omri)</a>
           <a class="btn-link" href="https://github.com/a-rk-on/omri/blob/main/paper/OMRI_Paper1_Universal_Neural_MRI_v1_0_5.pdf">Paper #1 PDF</a>
@@ -2740,12 +2740,12 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
     <!-- OMRI HUMAN vs SCIENTIST VIEW SWITCHER -->
     <div class="mode-bar" role="tablist" aria-label="OMRI Audience View">
       <button class="mode-btn active" id="tab-omri-human" onclick="setOmriView('human')">
-        <span class="m-title"><span data-lang="ru">1. Для людей — 33 модуля МРТ простыми словами</span><span data-lang="en">1. Human View — 33 MRI Modules in Plain Words</span></span>
-        <span class="m-sub"><span data-lang="ru">Без формул: 36 самостоятельных препринта (№1–№36) на CERN Zenodo</span><span data-lang="en">Zero jargon: 36 standalone preprints (#1–#36) on CERN Zenodo</span></span>
+        <span class="m-title"><span data-lang="ru">1. Для людей — 34 модуля МРТ простыми словами</span><span data-lang="en">1. Human View — 34 MRI Modules in Plain Words</span></span>
+        <span class="m-sub"><span data-lang="ru">Без формул: 37 самостоятельных препринта (№1–№37) на CERN Zenodo</span><span data-lang="en">Zero jargon: 37 standalone preprints (#1–#37) on CERN Zenodo</span></span>
       </button>
       <button class="mode-btn" id="tab-omri-sci" onclick="setOmriView('sci')">
         <span class="m-title"><span data-lang="ru">2. Для учёных и инженеров (<code>#omri-papers</code>)</span><span data-lang="en">2. Scientist &amp; Engineer Spec (<code>#omri-papers</code>)</span></span>
-        <span class="m-sub"><span data-lang="ru">Таблицы и отдельные DOI Препринтов №1–№36, <code>LOFO-CV Q²</code>, PDF и LaTeX</span><span data-lang="en">Standalone DOIs for Preprints #1–#36, <code>LOFO-CV Q²</code>, PDF &amp; LaTeX</span></span>
+        <span class="m-sub"><span data-lang="ru">Таблицы и отдельные DOI Препринтов №1–№37, <code>LOFO-CV Q²</code>, PDF и LaTeX</span><span data-lang="en">Standalone DOIs for Preprints #1–#37, <code>LOFO-CV Q²</code>, PDF &amp; LaTeX</span></span>
       </button>
     </div>
 
@@ -2753,18 +2753,18 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
     <div id="omri-view-human">
       <div class="box box-strong" style="margin:0 0 18px">
         <div data-lang="ru">
-          <h2 style="margin-top:0">🔬 Что такое <code>OMRI v1.3.7</code> простыми словами («Мотор» vs «МРТ-сканер»)</h2>
+          <h2 style="margin-top:0">🔬 Что такое <code>OMRI v1.3.8</code> простыми словами («Мотор» vs «МРТ-сканер»)</h2>
           <p>
             <b><code>OMRI</code> (<code>Open LLM MRI</code>)</b> — не чат-бот, а <b>открытый диагностический томограф и CI-контроль качества</b> для любых нейросетей (<code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba-2</code>, <code>RWKV-7</code>). Все <code>8</code> приборов работают в одной загрузке модели в VRAM без внешних баз данных и без платных вызовов «ИИ-судьи».
           </p>
-          <p style="margin-bottom:0"><b>Статус научных работ:</b> все 36 препринтов (<code>#1–#36</code>) — это <b>отдельные самодепонированные научные препринты</b> в CERN Zenodo (прошли многораундовый аудит LLM-Консилиума и воспроизводимые GPU-проверки, но не проходили журнальное рецензирование).</p>
+          <p style="margin-bottom:0"><b>Статус научных работ:</b> все 37 препринтов (<code>#1–#37</code>) — это <b>отдельные самодепонированные научные препринты</b> в CERN Zenodo (прошли многораундовый аудит LLM-Консилиума и воспроизводимые GPU-проверки, но не проходили журнальное рецензирование).</p>
         </div>
         <div data-lang="en">
-          <h2 style="margin-top:0">🔬 What Is <code>OMRI v1.3.7</code> in Plain Words (“The Engine” vs “The MRI Scanner”)</h2>
+          <h2 style="margin-top:0">🔬 What Is <code>OMRI v1.3.8</code> in Plain Words (“The Engine” vs “The MRI Scanner”)</h2>
           <p>
             <b><code>OMRI</code> (<code>Open LLM MRI</code>)</b> is not a chatbot — it is a <b>vendor-neutral diagnostic tomograph and CI/CD deployment gate</b> for any open-weight LLM (<code>Transformer</code>, <code>GQA</code>, <code>SWA</code>, <code>MLA</code>, <code>MoE</code>, <code>Mamba-2</code>, <code>RWKV-7</code>). All <code>8</code> instruments run inside a single VRAM session with zero external DBs and zero <code>LLM-as-a-Judge</code> calls.
           </p>
-          <p style="margin-bottom:0"><b>Publication Disclosure:</b> All 36 papers (<code>#1–#36</code>) are <b>standalone self-deposited scientific preprints</b> on CERN Zenodo (audited by multi-vendor LLM Consiliums and clean-room GPU suites; not peer-reviewed by an academic journal or conference).</p>
+          <p style="margin-bottom:0"><b>Publication Disclosure:</b> All 37 papers (<code>#1–#37</code>) are <b>standalone self-deposited scientific preprints</b> on CERN Zenodo (audited by multi-vendor LLM Consiliums and clean-room GPU suites; not peer-reviewed by an academic journal or conference).</p>
         </div>
       </div>
 
@@ -2855,7 +2855,7 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
         </table>
       </div>
 
-      <h2>Standalone Preprints #3–#36 (Individual CERN Zenodo Preprint DOIs — Self-Deposited)</h2>
+      <h2>Standalone Preprints #3–#37 (Individual CERN Zenodo Preprint DOIs — Self-Deposited)</h2>
       <div class="table-scroll">
         <table>
           <thead>
@@ -2896,6 +2896,7 @@ python benchmarks/verify_arkon_zero_duel_checkpoint.py --download</pre>
             <tr><td><b>#34 <code>OMRI-INT4-GQA-FUSED-8K</code></b></td><td><code>--int4-gqa-fused-mri</code></td><td>Externally pre-registered (DOI 10.5281/zenodo.25832031); frozen #33 (d1f67206) + pre-reg #34 (d27e818e); 24/24 OK T4 models (0 tol=0 mismatches, 0 spills); Holm(3) matched CUDA Graph S=32 (K &amp; graph-dependent; eager E2E 20/24 slower, p=0.643 NS): H1 Iso8K 0.9047x (pH=3.23e-02, MHA-driven/sign NS), H2 E2E16 0.9543x (pH=1.07e-06), H3 vs V00 0.6121x (pH=8.82e-06); EqByte K=2048 KL=-0.3235 nats</td><td><a href="https://doi.org/10.5281/zenodo.25835124"><code>25835124</code></a> (prereg <a href="https://doi.org/10.5281/zenodo.25832031"><code>25832031</code></a>, sw <a href="https://doi.org/10.5281/zenodo.25835076"><code>25835076</code></a>)</td><td><a href="https://github.com/a-rk-on/omri/blob/main/paper/OMRI_INT4_GQA_FUSED_8K_Paper34_MatchedGraph_Coalesced_KLayout_and_GQA_Grouped_INT4_SplitK_v1_3_4.pdf">PDF</a> · <a href="https://github.com/a-rk-on/omri/blob/main/docs/OMRI_INT4_GQA_FUSED_8K_Paper34_MatchedGraph_Coalesced_KLayout_and_GQA_Grouped_INT4_SplitK.md">MD</a> · <a href="https://github.com/a-rk-on/omri/blob/main/paper/omri_int4_gqa_fused_8k.tex">TeX</a></td></tr>
             <tr><td><b>#35 <code>OMRI-INT4-GQA-WARPSWEEP-AND-ORDERCTRL</code></b></td><td><code>--int4-gqa-warpsweep-mri</code></td><td>Externally pre-registered (DOI 10.5281/zenodo.25840055); frozen #33/#34 + pre-reg #35 (ce05051a); 24/24 OK T4 models (0 OOM, 0 confirmatory spills); held-out 0-spill default-TILE_N nw in {2,4,8} sweep (23/24 FP16 nw=2): H1 Iso8K 1.1088x (pH=0.0830 NS; GQA 16/16 slower 1.2713x vs MHA 8/8 faster 0.8434x), H2 E2E16 0.9740x (pH=0.0029), H3 vs #33 nw=2/4 1.1097x (pH=0.0830 NS); MHA AB/BA PTX==8/8 (TOST +-0.002 inconclusive)</td><td><a href="https://doi.org/10.5281/zenodo.25854243"><code>25854243</code></a> (prereg <a href="https://doi.org/10.5281/zenodo.25840055"><code>25840055</code></a>, sw <a href="https://doi.org/10.5281/zenodo.25854200"><code>25854200</code></a>)</td><td><a href="https://github.com/a-rk-on/omri/blob/main/paper/OMRI_INT4_GQA_WARPSWEEP_AND_ORDERCTRL_Paper35_HeldOut_WarpSweep_ABBA_OrderControl_and_NonPow2_Diagnostics_v1_3_5.pdf">PDF</a> · <a href="https://github.com/a-rk-on/omri/blob/main/docs/OMRI_INT4_GQA_WARPSWEEP_AND_ORDERCTRL_Paper35_HeldOut_WarpSweep_ABBA_OrderControl_and_NonPow2_Diagnostics.md">MD</a> · <a href="https://github.com/a-rk-on/omri/blob/main/paper/omri_int4_gqa_warpsweep_orderctrl.tex">TeX</a></td></tr>
             <tr><td><b>#36 <code>OMRI-INT4-TILEN-SPLITK-FACTORIAL-AND-G2REV</code></b></td><td><code>--int4-tilen-splitk-mri</code></td><td>Externally pre-registered (DOI 10.5281/zenodo.25860870, verifier &amp; census hashed pre-DOI); frozen #33/#34/#35 + pre-reg #36 (a8936ede); 24/24 OK T4 models (0 OOM, 0 confirmatory spills); common both-arm 0-spill TILE_N x S x nw factorial: H1 TN16/32 1.2800x (pH=3.576e-07), H2 S16/32 1.0826x (pH=3.576e-07), H3 grid-best 0.8559x (pH=0.0653 NS; GQA 1.0951x vs MHA 0.5228x); warm-state g=2 sentinels 0.7400x slope / 0.7333x leaf (4/4 faster; discloses pleias 44.0 us gap, danube3 R2=0.941, FP16 prof overhead 2.14x, 0x04 SwPowerCap)</td><td><a href="https://doi.org/10.5281/zenodo.25872373"><code>25872373</code></a> (prereg <a href="https://doi.org/10.5281/zenodo.25860870"><code>25860870</code></a>, sw <a href="https://doi.org/10.5281/zenodo.25873616"><code>25873616</code></a>)</td><td><a href="https://github.com/a-rk-on/omri/blob/main/paper/OMRI_INT4_TILEN_SPLITK_FACTORIAL_AND_G2REV_Paper36_CommonSupport_TileNS_Factorial_and_SMClock_G2Reversal_v1_3_6.pdf">PDF</a> · <a href="https://github.com/a-rk-on/omri/blob/main/docs/OMRI_INT4_TILEN_SPLITK_FACTORIAL_AND_G2REV_Paper36_CommonSupport_TileNS_Factorial_and_SMClock_G2Reversal.md">MD</a> · <a href="https://github.com/a-rk-on/omri/blob/main/paper/omri_int4_tilen_splitk_g2rev.tex">TeX</a></td></tr>
+            <tr><td><b>#37 <code>OMRI-INT4-LGC-CLOCKLOCK-CAUSAL-CROSSOVER</code></b></td><td><code>--int4-lgc-clocklock-mri</code></td><td>Externally pre-registered Amendment v2 (DOI 10.5281/zenodo.25894352, parent v1 10.5281/zenodo.25893952, verifier hashed pre-DOI); corrects #36 untested -lgc assumption (uid=0, -pm 1/-lgc/-rgc rc=0, rgc_nz=0); locked #33-#36 + #37 (e698a270, enabled=True Day-1); 24/24 fresh counterbalanced (12 asc/12 desc) T4 models (0 OOM, 0 spills, 24 unique recycled UUIDs); Rank-3 Holm(3) exact 2^24 sign-flip: H1 Iso 585-&gt;1200 diff. elast -0.289865 (pH=2.098e-04; bimodal MHA -0.689 vs G&gt;=4 ~0), H2 secant-slope diff -0.057302 (pH=0.1963 NS), H3 E2E-16 585-&gt;900 DiD -0.012283 (24/24 neg, pH=3.576e-07; 0-bad-poll n=16: -0.008311, p=3.052e-05); Iso geomean 1.0621x -&gt; 0.9467x -&gt; 0.8624x (4/4 G=2 cross 1.000x); locked 1200 MHz amortization FP16_best R2=0.9995 (c1=303.1 us) vs V11_best R2=0.0475</td><td><a href="https://doi.org/10.5281/zenodo.25901337"><code>25901337</code></a> (prereg v2 <a href="https://doi.org/10.5281/zenodo.25894352"><code>25894352</code></a>, sw <a href="https://doi.org/10.5281/zenodo.25901299"><code>25901299</code></a>)</td><td><a href="https://github.com/a-rk-on/omri/blob/main/paper/OMRI_INT4_LGC_CLOCKLOCK_CAUSAL_CROSSOVER_Paper37_HardwareLocked_SMClock_CausalCrossover_and_Roofline_v1_3_8.pdf">PDF</a> · <a href="https://github.com/a-rk-on/omri/blob/main/docs/OMRI_INT4_LGC_CLOCKLOCK_CAUSAL_CROSSOVER_Paper37_HardwareLocked_SMClock_CausalCrossover_and_Roofline.md">MD</a> · <a href="https://github.com/a-rk-on/omri/blob/main/paper/omri_int4_lgc_clocklock_causal.tex">TeX</a></td></tr>
           </tbody>
         </table>
       </div>
